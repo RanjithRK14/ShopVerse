@@ -65,7 +65,7 @@ Frontend (React) → Backend (Spring Boot REST APIs) → Database (MySQL)
 git clone https://github.com/RanjithRK14/ShopVerse.git
 ```
 2. Configure database in application.properties
-```bash
+```properties
 spring.datasource.url=jdbc:mysql://localhost:3306/your_db
 spring.datasource.username=root
 spring.datasource.password=your_password
