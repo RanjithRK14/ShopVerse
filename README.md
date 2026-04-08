@@ -5,6 +5,11 @@ ShopVerse is a full-stack e-commerce application built using **Spring Boot and R
 
 ---
 
+## 🌐 Live Demo
+[https://ai-emailgen.netlify.app](https://shopverse-app.netlify.app)
+
+---
+
 ## ✨ Features
 - Product management (Create, Read, Update, Delete)  
 - RESTful API integration  
